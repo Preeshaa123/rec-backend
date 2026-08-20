@@ -1,0 +1,2 @@
+estimate_type,value,ci_low,ci_high,matched_pairs,treated_n,control_n
+ATT,0.059597487452299085,-0.3038599842086167,0.4046143077287745,67,67,67

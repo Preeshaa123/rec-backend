@@ -1,0 +1,111 @@
+{
+  "balance_summary": {
+    "n_covariates": 20,
+    "mean_abs_smd_before": 1.049694106237805,
+    "mean_abs_smd_after": 0.7813776338350834,
+    "max_abs_smd_before": 1.3051968766169184,
+    "max_abs_smd_after": 1.1002632501232172
+  },
+  "covariates": [
+    {
+      "covariate": "active_flag",
+      "smd_before": 1.1563991137151142,
+      "smd_after": 0.0
+    },
+    {
+      "covariate": "avg_nrx_pre",
+      "smd_before": 1.1707863455639802,
+      "smd_after": -1.0725530769900278
+    },
+    {
+      "covariate": "avg_trx_pre",
+      "smd_before": 1.1710263168720916,
+      "smd_after": -1.1002632501232172
+    },
+    {
+      "covariate": "avg_competitor_trx_pre",
+      "smd_before": 1.1173500813430102,
+      "smd_after": -1.0855573224207942
+    },
+    {
+      "covariate": "total_nrx_pre",
+      "smd_before": 1.1045288683477121,
+      "smd_after": -0.880087089942565
+    },
+    {
+      "covariate": "total_trx_pre",
+      "smd_before": 1.1037615250666668,
+      "smd_after": -0.9193566881696501
+    },
+    {
+      "covariate": "nrx_trend_pre",
+      "smd_before": -0.14781877712087146,
+      "smd_after": 0.15672463595579877
+    },
+    {
+      "covariate": "avg_nrx_post",
+      "smd_before": 1.1281737860774586,
+      "smd_after": -1.0100825304563066
+    },
+    {
+      "covariate": "avg_trx_post",
+      "smd_before": 1.1600759952964856,
+      "smd_after": -1.0297498957056688
+    },
+    {
+      "covariate": "total_nrx_post",
+      "smd_before": 1.0720859535668315,
+      "smd_after": -0.8125352019111401
+    },
+    {
+      "covariate": "total_trx_post",
+      "smd_before": 1.0941761747410752,
+      "smd_after": -0.8323806610745996
+    },
+    {
+      "covariate": "avg_rep_calls",
+      "smd_before": 1.198037574556844,
+      "smd_after": -1.0240629254240359
+    },
+    {
+      "covariate": "avg_emails",
+      "smd_before": 1.3051968766169184,
+      "smd_after": -0.7748070362784013
+    },
+    {
+      "covariate": "avg_samples",
+      "smd_before": 1.0047825364119893,
+      "smd_after": -0.808428535103783
+    },
+    {
+      "covariate": "avg_other_events",
+      "smd_before": 1.0628105839416966,
+      "smd_after": -0.3630360211838241
+    },
+    {
+      "covariate": "total_rep_calls",
+      "smd_before": 1.198037574556844,
+      "smd_after": -1.0240629254240359
+    },
+    {
+      "covariate": "total_emails",
+      "smd_before": 1.3051968766169184,
+      "smd_after": -0.7748070362784013
+    },
+    {
+      "covariate": "total_samples",
+      "smd_before": 1.0047825364119893,
+      "smd_after": -0.808428535103783
+    },
+    {
+      "covariate": "total_other_events",
+      "smd_before": 1.0628105839416966,
+      "smd_after": -0.3630360211838241
+    },
+    {
+      "covariate": "iptw_weight",
+      "smd_before": -0.4260440439898993,
+      "smd_after": -0.7875932879718104
+    }
+  ]
+}

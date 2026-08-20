@@ -1,0 +1,42 @@
+# Python environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and runtime artifacts
+*.log
+*.out
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+config.local.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local tooling/output caches
+.coverage
+htmlcov/
+
+# Keep generated ML artifacts in data/gold tracked
+# (do not ignore the repo's causal outputs)

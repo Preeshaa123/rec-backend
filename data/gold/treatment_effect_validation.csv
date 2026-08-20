@@ -1,0 +1,2 @@
+dataset,n_total_hcp,n_treated,n_control,n_matched_pairs,att,ci_low,ci_high,propensity_auc,brier_score,outcome_model_rmse,validation_status
+bronze,2500,1707,793,67,0.059597487452299085,-0.3038599842086167,0.4046143077287745,0.9213744259392465,0.09562696516513824,1.522755977468303,pass

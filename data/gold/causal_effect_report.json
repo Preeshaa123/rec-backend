@@ -1,0 +1,893 @@
+{
+  "project_root": "D:\\rec-backend",
+  "gold_dir": "D:\\rec-backend\\data\\gold",
+  "compatibility_gold_dir": "D:\\rec-backend\\data\\gold",
+  "data_profile": [
+    {
+      "dataset": "_checksums",
+      "rows": 13,
+      "columns": "filename,row_count,sha256,generated_at",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "business_assumptions",
+      "rows": 12,
+      "columns": "product,scenario,expected_fills_per_new_rx,net_contribution_per_fill,net_contribution_per_incremental_nrx",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "data_dictionary",
+      "rows": 75,
+      "columns": "dataset,column,data_type,description,example_value,constraints",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "data_quality_report",
+      "rows": 120,
+      "columns": "check_name,dataset,expected,observed,status",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "event_attendance",
+      "rows": 9926,
+      "columns": "event_id,hcp_id,registered,verified_attended,duration,engagement",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "event_cost",
+      "rows": 300,
+      "columns": "event_id,honorarium,venue,meal,travel,agency,total",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "event_invitations",
+      "rows": 28331,
+      "columns": "event_id,hcp_id,invited_at,channel,eligible_reason",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "events",
+      "rows": 300,
+      "columns": "event_id,date,topic,format,speaker,status",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "ground_truth",
+      "rows": 5033,
+      "columns": "event_id,hcp_id,true_event_effect_nrx,true_event_effect_trx",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "hcp_master",
+      "rows": 2500,
+      "columns": "hcp_id,specialty,region,segment,active_flag",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "hcp_rx_monthly",
+      "rows": 207596,
+      "columns": "hcp_id,month,product,nrx,trx,competitor_trx",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "identity_crosswalk",
+      "rows": 2500,
+      "columns": "master_hcp_id,crm_hcp_id,event_hcp_id,rx_vendor_hcp_id,match_status",
+      "missing_columns": "event_hcp_id,rx_vendor_hcp_id"
+    },
+    {
+      "dataset": "market_factors",
+      "rows": 224,
+      "columns": "region,month,access,seasonality,competitor_index",
+      "missing_columns": ""
+    },
+    {
+      "dataset": "marketing_activity",
+      "rows": 80000,
+      "columns": "hcp_id,date,rep_calls,emails,samples,other_events",
+      "missing_columns": ""
+    }
+  ],
+  "treatment_hcp_count": 1707,
+  "control_hcp_count": 793,
+  "matched_hcp_count": 67,
+  "matched_pair_count": 67,
+  "propensity_auc": 0.9213744259392465,
+  "brier_score": 0.09562696516513824,
+  "att": 0.059597487452299085,
+  "att_ci": [
+    -0.3038599842086167,
+    0.4046143077287745
+  ],
+  "effect_distribution": [
+    -2.5000000000000004,
+    1.2826086956521738,
+    2.416666666666666,
+    1.65,
+    -0.3750000000000001,
+    0.22916666666666663,
+    0.12878787878787867,
+    -0.8680555555555552,
+    -0.310144927536232,
+    -0.7840909090909091,
+    3.666666666666667,
+    -1.1888888888888887,
+    -0.9166666666666667,
+    -0.33823529411764697,
+    1.0000000000000002,
+    2.741830065359477,
+    1.3864734299516908,
+    -1.6666666666666665,
+    -0.6146245059288538,
+    -0.060606060606060774,
+    2.527777777777778,
+    -2.083333333333333,
+    0.9722222222222223,
+    -0.7499999999999996,
+    -0.5833333333333335,
+    2.6111111111111107,
+    -0.47777777777777786,
+    1.1560457516339866,
+    1.1666666666666665,
+    -0.9791666666666667,
+    1.5555555555555556,
+    -0.6307189542483662,
+    -1.3398692810457515,
+    -0.861111111111111,
+    -2.25,
+    0.4248366013071896,
+    -1.1388888888888886,
+    0.6541889483065957,
+    1.533868092691622,
+    0.45833333333333315,
+    -0.8936423054070107,
+    0.1568627450980391,
+    -0.28985507246376807,
+    -1.3333333333333335,
+    0.2584541062801934,
+    -0.0062388591800350834,
+    1.0000000000000002,
+    0.31666666666666665,
+    2.5,
+    -0.04545454545454586,
+    -0.6944444444444442,
+    -1.611111111111111,
+    -0.8055555555555554,
+    1.6111111111111112,
+    -0.33333333333333315,
+    1.1666666666666665,
+    2.1437908496732025,
+    0.7777777777777777,
+    -1.2222222222222223,
+    -1.0666666666666662,
+    1.1191325014854432,
+    -1.3888888888888888,
+    -0.6666666666666667,
+    -1.972222222222222,
+    -3.071895424836602,
+    1.9779411764705879,
+    -0.47946859903381656
+  ],
+  "top_attendance_factors": {
+    "active_flag": 0.14443454146385193,
+    "avg_rep_calls": 0.0921291932463646,
+    "specialty_Oncology": 0.08113434910774231,
+    "total_emails": 0.06933420151472092,
+    "avg_trx_pre": 0.06163685768842697,
+    "specialty_Dermatology": 0.04659060016274452,
+    "specialty_Psychiatry": 0.041280750185251236,
+    "avg_emails": 0.03308112919330597,
+    "specialty_Gastroenterology": 0.032607510685920715,
+    "specialty_Neurology": 0.03068672865629196
+  },
+  "balance_summary": {
+    "n_covariates": 20,
+    "mean_abs_smd_before": 1.049694106237805,
+    "mean_abs_smd_after": 0.7813776338350834,
+    "max_abs_smd_before": 1.3051968766169184,
+    "max_abs_smd_after": 1.1002632501232172
+  },
+  "validation": [
+    {
+      "dataset": "bronze",
+      "n_total_hcp": 2500,
+      "n_treated": 1707,
+      "n_control": 793,
+      "n_matched_pairs": 67,
+      "att": 0.059597487452299085,
+      "ci_low": -0.3038599842086167,
+      "ci_high": 0.4046143077287745,
+      "propensity_auc": 0.9213744259392465,
+      "brier_score": 0.09562696516513824,
+      "outcome_model_rmse": 1.522755977468303,
+      "validation_status": "pass"
+    }
+  ],
+  "matched_pairs": [
+    {
+      "treated_hcp_id": "HCP102086",
+      "control_hcp_id": "HCP102414",
+      "propensity_treated": 0.27272266149520874,
+      "propensity_control": 0.2731909453868866,
+      "score_distance": 0.00046828389167785645,
+      "treated_outcome": -0.33333333333333337,
+      "control_outcome": 2.166666666666667,
+      "ite_nrx": -2.5000000000000004
+    },
+    {
+      "treated_hcp_id": "HCP101514",
+      "control_hcp_id": "HCP100352",
+      "propensity_treated": 0.29515355825424194,
+      "propensity_control": 0.2954913079738617,
+      "score_distance": 0.000337749719619751,
+      "treated_outcome": -0.16666666666666663,
+      "control_outcome": -1.4492753623188406,
+      "ite_nrx": 1.2826086956521738
+    },
+    {
+      "treated_hcp_id": "HCP102276",
+      "control_hcp_id": "HCP101407",
+      "propensity_treated": 0.33597877621650696,
+      "propensity_control": 0.33585864305496216,
+      "score_distance": 0.0001201331615447998,
+      "treated_outcome": 0.33333333333333326,
+      "control_outcome": -2.083333333333333,
+      "ite_nrx": 2.416666666666666
+    },
+    {
+      "treated_hcp_id": "HCP100985",
+      "control_hcp_id": "HCP101170",
+      "propensity_treated": 0.34666064381599426,
+      "propensity_control": 0.3474070727825165,
+      "score_distance": 0.0007464289665222168,
+      "treated_outcome": 1.0,
+      "control_outcome": -0.6499999999999999,
+      "ite_nrx": 1.65
+    },
+    {
+      "treated_hcp_id": "HCP102098",
+      "control_hcp_id": "HCP100292",
+      "propensity_treated": 0.3537985384464264,
+      "propensity_control": 0.35293900966644287,
+      "score_distance": 0.0008595287799835205,
+      "treated_outcome": -0.08333333333333337,
+      "control_outcome": 0.29166666666666674,
+      "ite_nrx": -0.3750000000000001
+    },
+    {
+      "treated_hcp_id": "HCP100150",
+      "control_hcp_id": "HCP101354",
+      "propensity_treated": 0.36153271794319153,
+      "propensity_control": 0.361271470785141,
+      "score_distance": 0.0002612471580505371,
+      "treated_outcome": -0.08333333333333337,
+      "control_outcome": -0.3125,
+      "ite_nrx": 0.22916666666666663
+    },
+    {
+      "treated_hcp_id": "HCP101791",
+      "control_hcp_id": "HCP102441",
+      "propensity_treated": 0.4200308620929718,
+      "propensity_control": 0.4203422963619232,
+      "score_distance": 0.000311434268951416,
+      "treated_outcome": -0.25,
+      "control_outcome": -0.3787878787878787,
+      "ite_nrx": 0.12878787878787867
+    },
+    {
+      "treated_hcp_id": "HCP101384",
+      "control_hcp_id": "HCP101470",
+      "propensity_treated": 0.4450598359107971,
+      "propensity_control": 0.44439396262168884,
+      "score_distance": 0.0006658732891082764,
+      "treated_outcome": 0.13194444444444464,
+      "control_outcome": 0.9999999999999999,
+      "ite_nrx": -0.8680555555555552
+    },
+    {
+      "treated_hcp_id": "HCP101222",
+      "control_hcp_id": "HCP102465",
+      "propensity_treated": 0.44625553488731384,
+      "propensity_control": 0.44890064001083374,
+      "score_distance": 0.0026451051235198975,
+      "treated_outcome": 0.28985507246376807,
+      "control_outcome": 0.6000000000000001,
+      "ite_nrx": -0.310144927536232
+    },
+    {
+      "treated_hcp_id": "HCP101965",
+      "control_hcp_id": "HCP102237",
+      "propensity_treated": 0.45881298184394836,
+      "propensity_control": 0.45854490995407104,
+      "score_distance": 0.00026807188987731934,
+      "treated_outcome": 0.5909090909090909,
+      "control_outcome": 1.375,
+      "ite_nrx": -0.7840909090909091
+    },
+    {
+      "treated_hcp_id": "HCP101810",
+      "control_hcp_id": "HCP102240",
+      "propensity_treated": 0.46937206387519836,
+      "propensity_control": 0.4697347581386566,
+      "score_distance": 0.00036269426345825195,
+      "treated_outcome": 0.2777777777777777,
+      "control_outcome": -3.3888888888888893,
+      "ite_nrx": 3.666666666666667
+    },
+    {
+      "treated_hcp_id": "HCP100065",
+      "control_hcp_id": "HCP100528",
+      "propensity_treated": 0.47530853748321533,
+      "propensity_control": 0.4757089614868164,
+      "score_distance": 0.0004004240036010742,
+      "treated_outcome": -0.6333333333333333,
+      "control_outcome": 0.5555555555555554,
+      "ite_nrx": -1.1888888888888887
+    },
+    {
+      "treated_hcp_id": "HCP100952",
+      "control_hcp_id": "HCP100095",
+      "propensity_treated": 0.4756935238838196,
+      "propensity_control": 0.4769148528575897,
+      "score_distance": 0.0012213289737701416,
+      "treated_outcome": 0.8333333333333335,
+      "control_outcome": 1.7500000000000002,
+      "ite_nrx": -0.9166666666666667
+    },
+    {
+      "treated_hcp_id": "HCP101862",
+      "control_hcp_id": "HCP100608",
+      "propensity_treated": 0.475852906703949,
+      "propensity_control": 0.47939953207969666,
+      "score_distance": 0.0035466253757476807,
+      "treated_outcome": -0.588235294117647,
+      "control_outcome": -0.25,
+      "ite_nrx": -0.33823529411764697
+    },
+    {
+      "treated_hcp_id": "HCP101180",
+      "control_hcp_id": "HCP101614",
+      "propensity_treated": 0.47895288467407227,
+      "propensity_control": 0.4803291857242584,
+      "score_distance": 0.0013763010501861572,
+      "treated_outcome": 0.33333333333333326,
+      "control_outcome": -0.666666666666667,
+      "ite_nrx": 1.0000000000000002
+    },
+    {
+      "treated_hcp_id": "HCP101708",
+      "control_hcp_id": "HCP102262",
+      "propensity_treated": 0.4802314043045044,
+      "propensity_control": 0.4833187162876129,
+      "score_distance": 0.0030873119831085205,
+      "treated_outcome": -0.0915032679738561,
+      "control_outcome": -2.8333333333333335,
+      "ite_nrx": 2.741830065359477
+    },
+    {
+      "treated_hcp_id": "HCP100357",
+      "control_hcp_id": "HCP102252",
+      "propensity_treated": 0.4835267961025238,
+      "propensity_control": 0.487652450799942,
+      "score_distance": 0.004125654697418213,
+      "treated_outcome": 0.9444444444444446,
+      "control_outcome": -0.4420289855072461,
+      "ite_nrx": 1.3864734299516908
+    },
+    {
+      "treated_hcp_id": "HCP101104",
+      "control_hcp_id": "HCP101072",
+      "propensity_treated": 0.4852592647075653,
+      "propensity_control": 0.4893516004085541,
+      "score_distance": 0.0040923357009887695,
+      "treated_outcome": -2.5,
+      "control_outcome": -0.8333333333333335,
+      "ite_nrx": -1.6666666666666665
+    },
+    {
+      "treated_hcp_id": "HCP100983",
+      "control_hcp_id": "HCP102292",
+      "propensity_treated": 0.4887996315956116,
+      "propensity_control": 0.49431857466697693,
+      "score_distance": 0.0055189430713653564,
+      "treated_outcome": -0.11462450592885376,
+      "control_outcome": 0.5,
+      "ite_nrx": -0.6146245059288538
+    },
+    {
+      "treated_hcp_id": "HCP100738",
+      "control_hcp_id": "HCP101230",
+      "propensity_treated": 0.502020001411438,
+      "propensity_control": 0.505677342414856,
+      "score_distance": 0.0036573410034179688,
+      "treated_outcome": 0.2727272727272727,
+      "control_outcome": 0.3333333333333335,
+      "ite_nrx": -0.060606060606060774
+    },
+    {
+      "treated_hcp_id": "HCP100417",
+      "control_hcp_id": "HCP102164",
+      "propensity_treated": 0.5068433284759521,
+      "propensity_control": 0.49798446893692017,
+      "score_distance": 0.008858859539031982,
+      "treated_outcome": 0.5833333333333335,
+      "control_outcome": -1.9444444444444446,
+      "ite_nrx": 2.527777777777778
+    },
+    {
+      "treated_hcp_id": "HCP101544",
+      "control_hcp_id": "HCP100959",
+      "propensity_treated": 0.5091942548751831,
+      "propensity_control": 0.5174380540847778,
+      "score_distance": 0.008243799209594727,
+      "treated_outcome": -0.16666666666666652,
+      "control_outcome": 1.9166666666666667,
+      "ite_nrx": -2.083333333333333
+    },
+    {
+      "treated_hcp_id": "HCP101824",
+      "control_hcp_id": "HCP100449",
+      "propensity_treated": 0.5118767023086548,
+      "propensity_control": 0.5176675915718079,
+      "score_distance": 0.005790889263153076,
+      "treated_outcome": -0.4722222222222223,
+      "control_outcome": -1.4444444444444446,
+      "ite_nrx": 0.9722222222222223
+    },
+    {
+      "treated_hcp_id": "HCP102006",
+      "control_hcp_id": "HCP102314",
+      "propensity_treated": 0.5193753242492676,
+      "propensity_control": 0.5244263410568237,
+      "score_distance": 0.005051016807556152,
+      "treated_outcome": -0.583333333333333,
+      "control_outcome": 0.16666666666666652,
+      "ite_nrx": -0.7499999999999996
+    },
+    {
+      "treated_hcp_id": "HCP102268",
+      "control_hcp_id": "HCP102293",
+      "propensity_treated": 0.5207532048225403,
+      "propensity_control": 0.5296276211738586,
+      "score_distance": 0.00887441635131836,
+      "treated_outcome": 0.125,
+      "control_outcome": 0.7083333333333335,
+      "ite_nrx": -0.5833333333333335
+    },
+    {
+      "treated_hcp_id": "HCP101307",
+      "control_hcp_id": "HCP101523",
+      "propensity_treated": 0.5225803256034851,
+      "propensity_control": 0.5304699540138245,
+      "score_distance": 0.007889628410339355,
+      "treated_outcome": -0.22222222222222232,
+      "control_outcome": -2.833333333333333,
+      "ite_nrx": 2.6111111111111107
+    },
+    {
+      "treated_hcp_id": "HCP101922",
+      "control_hcp_id": "HCP100421",
+      "propensity_treated": 0.5230689644813538,
+      "propensity_control": 0.5316026210784912,
+      "score_distance": 0.008533656597137451,
+      "treated_outcome": 0.16666666666666652,
+      "control_outcome": 0.6444444444444444,
+      "ite_nrx": -0.47777777777777786
+    },
+    {
+      "treated_hcp_id": "HCP100967",
+      "control_hcp_id": "HCP101281",
+      "propensity_treated": 0.544758677482605,
+      "propensity_control": 0.5442183613777161,
+      "score_distance": 0.000540316104888916,
+      "treated_outcome": -0.3472222222222223,
+      "control_outcome": -1.503267973856209,
+      "ite_nrx": 1.1560457516339866
+    },
+    {
+      "treated_hcp_id": "HCP102409",
+      "control_hcp_id": "HCP101983",
+      "propensity_treated": 0.546573281288147,
+      "propensity_control": 0.5439950823783875,
+      "score_distance": 0.0025781989097595215,
+      "treated_outcome": 0.8333333333333333,
+      "control_outcome": -0.33333333333333326,
+      "ite_nrx": 1.1666666666666665
+    },
+    {
+      "treated_hcp_id": "HCP101377",
+      "control_hcp_id": "HCP101658",
+      "propensity_treated": 0.5545914173126221,
+      "propensity_control": 0.5610585808753967,
+      "score_distance": 0.006467163562774658,
+      "treated_outcome": -0.2569444444444444,
+      "control_outcome": 0.7222222222222223,
+      "ite_nrx": -0.9791666666666667
+    },
+    {
+      "treated_hcp_id": "HCP100068",
+      "control_hcp_id": "HCP101012",
+      "propensity_treated": 0.5634873509407043,
+      "propensity_control": 0.5618057250976562,
+      "score_distance": 0.0016816258430480957,
+      "treated_outcome": 0.4722222222222223,
+      "control_outcome": -1.0833333333333333,
+      "ite_nrx": 1.5555555555555556
+    },
+    {
+      "treated_hcp_id": "HCP101520",
+      "control_hcp_id": "HCP101848",
+      "propensity_treated": 0.5637304782867432,
+      "propensity_control": 0.5616855621337891,
+      "score_distance": 0.0020449161529541016,
+      "treated_outcome": -0.16666666666666674,
+      "control_outcome": 0.4640522875816995,
+      "ite_nrx": -0.6307189542483662
+    },
+    {
+      "treated_hcp_id": "HCP100722",
+      "control_hcp_id": "HCP100518",
+      "propensity_treated": 0.565032958984375,
+      "propensity_control": 0.5697320103645325,
+      "score_distance": 0.004699051380157471,
+      "treated_outcome": 0.3267973856209152,
+      "control_outcome": 1.6666666666666667,
+      "ite_nrx": -1.3398692810457515
+    },
+    {
+      "treated_hcp_id": "HCP101755",
+      "control_hcp_id": "HCP100612",
+      "propensity_treated": 0.5672341585159302,
+      "propensity_control": 0.5750036835670471,
+      "score_distance": 0.007769525051116943,
+      "treated_outcome": 0.41666666666666663,
+      "control_outcome": 1.2777777777777777,
+      "ite_nrx": -0.861111111111111
+    },
+    {
+      "treated_hcp_id": "HCP102216",
+      "control_hcp_id": "HCP101699",
+      "propensity_treated": 0.5677146911621094,
+      "propensity_control": 0.5755447745323181,
+      "score_distance": 0.00783008337020874,
+      "treated_outcome": 0.11111111111111116,
+      "control_outcome": 2.361111111111111,
+      "ite_nrx": -2.25
+    },
+    {
+      "treated_hcp_id": "HCP100291",
+      "control_hcp_id": "HCP100508",
+      "propensity_treated": 0.5729570388793945,
+      "propensity_control": 0.5839154720306396,
+      "score_distance": 0.010958433151245117,
+      "treated_outcome": 0.9281045751633987,
+      "control_outcome": 0.5032679738562091,
+      "ite_nrx": 0.4248366013071896
+    },
+    {
+      "treated_hcp_id": "HCP100567",
+      "control_hcp_id": "HCP101339",
+      "propensity_treated": 0.5736392736434937,
+      "propensity_control": 0.5909052491188049,
+      "score_distance": 0.01726597547531128,
+      "treated_outcome": -0.7222222222222221,
+      "control_outcome": 0.4166666666666665,
+      "ite_nrx": -1.1388888888888886
+    },
+    {
+      "treated_hcp_id": "HCP101262",
+      "control_hcp_id": "HCP102034",
+      "propensity_treated": 0.5843742489814758,
+      "propensity_control": 0.5934846997261047,
+      "score_distance": 0.009110450744628906,
+      "treated_outcome": 0.7450980392156865,
+      "control_outcome": 0.09090909090909083,
+      "ite_nrx": 0.6541889483065957
+    },
+    {
+      "treated_hcp_id": "HCP100878",
+      "control_hcp_id": "HCP101937",
+      "propensity_treated": 0.5864030718803406,
+      "propensity_control": 0.5954771637916565,
+      "score_distance": 0.009074091911315918,
+      "treated_outcome": 0.8823529411764706,
+      "control_outcome": -0.6515151515151514,
+      "ite_nrx": 1.533868092691622
+    },
+    {
+      "treated_hcp_id": "HCP100890",
+      "control_hcp_id": "HCP101570",
+      "propensity_treated": 0.5909168720245361,
+      "propensity_control": 0.5955045223236084,
+      "score_distance": 0.004587650299072266,
+      "treated_outcome": 0.33333333333333337,
+      "control_outcome": -0.12499999999999978,
+      "ite_nrx": 0.45833333333333315
+    },
+    {
+      "treated_hcp_id": "HCP101728",
+      "control_hcp_id": "HCP100062",
+      "propensity_treated": 0.592000424861908,
+      "propensity_control": 0.6020233035087585,
+      "score_distance": 0.010022878646850586,
+      "treated_outcome": -0.6060606060606061,
+      "control_outcome": 0.28758169934640465,
+      "ite_nrx": -0.8936423054070107
+    },
+    {
+      "treated_hcp_id": "HCP101211",
+      "control_hcp_id": "HCP102349",
+      "propensity_treated": 0.5967035889625549,
+      "propensity_control": 0.6200878620147705,
+      "score_distance": 0.023384273052215576,
+      "treated_outcome": 0.26797385620915026,
+      "control_outcome": 0.11111111111111116,
+      "ite_nrx": 0.1568627450980391
+    },
+    {
+      "treated_hcp_id": "HCP100279",
+      "control_hcp_id": "HCP102092",
+      "propensity_treated": 0.5971494317054749,
+      "propensity_control": 0.6232010722160339,
+      "score_distance": 0.026051640510559082,
+      "treated_outcome": -0.3333333333333335,
+      "control_outcome": -0.04347826086956541,
+      "ite_nrx": -0.28985507246376807
+    },
+    {
+      "treated_hcp_id": "HCP102118",
+      "control_hcp_id": "HCP100404",
+      "propensity_treated": 0.5994246602058411,
+      "propensity_control": 0.6240954399108887,
+      "score_distance": 0.024670779705047607,
+      "treated_outcome": -0.8333333333333335,
+      "control_outcome": 0.5,
+      "ite_nrx": -1.3333333333333335
+    },
+    {
+      "treated_hcp_id": "HCP101764",
+      "control_hcp_id": "HCP101631",
+      "propensity_treated": 0.6062688231468201,
+      "propensity_control": 0.6307967901229858,
+      "score_distance": 0.02452796697616577,
+      "treated_outcome": 0.7222222222222222,
+      "control_outcome": 0.4637681159420288,
+      "ite_nrx": 0.2584541062801934
+    },
+    {
+      "treated_hcp_id": "HCP100185",
+      "control_hcp_id": "HCP100765",
+      "propensity_treated": 0.6090652346611023,
+      "propensity_control": 0.6363593935966492,
+      "score_distance": 0.027294158935546875,
+      "treated_outcome": 0.6212121212121213,
+      "control_outcome": 0.6274509803921564,
+      "ite_nrx": -0.0062388591800350834
+    },
+    {
+      "treated_hcp_id": "HCP102228",
+      "control_hcp_id": "HCP102210",
+      "propensity_treated": 0.6101248860359192,
+      "propensity_control": 0.6517896056175232,
+      "score_distance": 0.041664719581604004,
+      "treated_outcome": 0.0,
+      "control_outcome": -1.0000000000000002,
+      "ite_nrx": 1.0000000000000002
+    },
+    {
+      "treated_hcp_id": "HCP100809",
+      "control_hcp_id": "HCP100751",
+      "propensity_treated": 0.6119813323020935,
+      "propensity_control": 0.6624443531036377,
+      "score_distance": 0.05046302080154419,
+      "treated_outcome": 1.05,
+      "control_outcome": 0.7333333333333334,
+      "ite_nrx": 0.31666666666666665
+    },
+    {
+      "treated_hcp_id": "HCP101750",
+      "control_hcp_id": "HCP102094",
+      "propensity_treated": 0.6161988377571106,
+      "propensity_control": 0.6656808853149414,
+      "score_distance": 0.04948204755783081,
+      "treated_outcome": -0.33333333333333326,
+      "control_outcome": -2.833333333333333,
+      "ite_nrx": 2.5
+    },
+    {
+      "treated_hcp_id": "HCP102249",
+      "control_hcp_id": "HCP100001",
+      "propensity_treated": 0.6177600622177124,
+      "propensity_control": 0.6738966703414917,
+      "score_distance": 0.0561366081237793,
+      "treated_outcome": -0.3787878787878789,
+      "control_outcome": -0.33333333333333304,
+      "ite_nrx": -0.04545454545454586
+    },
+    {
+      "treated_hcp_id": "HCP102201",
+      "control_hcp_id": "HCP102123",
+      "propensity_treated": 0.6181403398513794,
+      "propensity_control": 0.686356782913208,
+      "score_distance": 0.06821644306182861,
+      "treated_outcome": 0.05555555555555558,
+      "control_outcome": 0.7499999999999998,
+      "ite_nrx": -0.6944444444444442
+    },
+    {
+      "treated_hcp_id": "HCP101066",
+      "control_hcp_id": "HCP101751",
+      "propensity_treated": 0.6200954914093018,
+      "propensity_control": 0.5358753204345703,
+      "score_distance": 0.08422017097473145,
+      "treated_outcome": -0.3888888888888886,
+      "control_outcome": 1.2222222222222223,
+      "ite_nrx": -1.611111111111111
+    },
+    {
+      "treated_hcp_id": "HCP100884",
+      "control_hcp_id": "HCP102352",
+      "propensity_treated": 0.6217741966247559,
+      "propensity_control": 0.7059280872344971,
+      "score_distance": 0.08415389060974121,
+      "treated_outcome": -0.2222222222222221,
+      "control_outcome": 0.5833333333333333,
+      "ite_nrx": -0.8055555555555554
+    },
+    {
+      "treated_hcp_id": "HCP101991",
+      "control_hcp_id": "HCP100376",
+      "propensity_treated": 0.6218944787979126,
+      "propensity_control": 0.5342547297477722,
+      "score_distance": 0.08763974905014038,
+      "treated_outcome": 0.6666666666666667,
+      "control_outcome": -0.9444444444444444,
+      "ite_nrx": 1.6111111111111112
+    },
+    {
+      "treated_hcp_id": "HCP101567",
+      "control_hcp_id": "HCP100017",
+      "propensity_treated": 0.6225060820579529,
+      "propensity_control": 0.7097395658493042,
+      "score_distance": 0.08723348379135132,
+      "treated_outcome": -0.6666666666666665,
+      "control_outcome": -0.33333333333333337,
+      "ite_nrx": -0.33333333333333315
+    },
+    {
+      "treated_hcp_id": "HCP100159",
+      "control_hcp_id": "HCP101484",
+      "propensity_treated": 0.6255683898925781,
+      "propensity_control": 0.7159854769706726,
+      "score_distance": 0.09041708707809448,
+      "treated_outcome": -0.22222222222222232,
+      "control_outcome": -1.3888888888888888,
+      "ite_nrx": 1.1666666666666665
+    },
+    {
+      "treated_hcp_id": "HCP102277",
+      "control_hcp_id": "HCP100730",
+      "propensity_treated": 0.6295825242996216,
+      "propensity_control": 0.5337868928909302,
+      "score_distance": 0.0957956314086914,
+      "treated_outcome": 0.14379084967320255,
+      "control_outcome": -2.0,
+      "ite_nrx": 2.1437908496732025
+    },
+    {
+      "treated_hcp_id": "HCP101661",
+      "control_hcp_id": "HCP101855",
+      "propensity_treated": 0.6302698254585266,
+      "propensity_control": 0.5324636101722717,
+      "score_distance": 0.09780621528625488,
+      "treated_outcome": 0.7222222222222223,
+      "control_outcome": -0.05555555555555536,
+      "ite_nrx": 0.7777777777777777
+    },
+    {
+      "treated_hcp_id": "HCP102040",
+      "control_hcp_id": "HCP100131",
+      "propensity_treated": 0.6309257745742798,
+      "propensity_control": 0.7289837002754211,
+      "score_distance": 0.09805792570114136,
+      "treated_outcome": 0.7777777777777777,
+      "control_outcome": 2.0,
+      "ite_nrx": -1.2222222222222223
+    },
+    {
+      "treated_hcp_id": "HCP101821",
+      "control_hcp_id": "HCP100319",
+      "propensity_treated": 0.6402475833892822,
+      "propensity_control": 0.7396458983421326,
+      "score_distance": 0.09939831495285034,
+      "treated_outcome": -0.833333333333333,
+      "control_outcome": 0.23333333333333317,
+      "ite_nrx": -1.0666666666666662
+    },
+    {
+      "treated_hcp_id": "HCP100283",
+      "control_hcp_id": "HCP100132",
+      "propensity_treated": 0.6435807347297668,
+      "propensity_control": 0.7429055571556091,
+      "score_distance": 0.09932482242584229,
+      "treated_outcome": 0.6797385620915035,
+      "control_outcome": -0.43939393939393967,
+      "ite_nrx": 1.1191325014854432
+    },
+    {
+      "treated_hcp_id": "HCP100381",
+      "control_hcp_id": "HCP100846",
+      "propensity_treated": 0.6570065021514893,
+      "propensity_control": 0.7554075121879578,
+      "score_distance": 0.0984010100364685,
+      "treated_outcome": 0.4444444444444442,
+      "control_outcome": 1.833333333333333,
+      "ite_nrx": -1.3888888888888888
+    },
+    {
+      "treated_hcp_id": "HCP100910",
+      "control_hcp_id": "HCP101721",
+      "propensity_treated": 0.6768767237663269,
+      "propensity_control": 0.7647375464439392,
+      "score_distance": 0.0878608226776123,
+      "treated_outcome": 0.16666666666666652,
+      "control_outcome": 0.8333333333333333,
+      "ite_nrx": -0.6666666666666667
+    },
+    {
+      "treated_hcp_id": "HCP101679",
+      "control_hcp_id": "HCP101978",
+      "propensity_treated": 0.6776998043060303,
+      "propensity_control": 0.7677528858184814,
+      "score_distance": 0.09005308151245117,
+      "treated_outcome": -0.16666666666666674,
+      "control_outcome": 1.8055555555555554,
+      "ite_nrx": -1.972222222222222
+    },
+    {
+      "treated_hcp_id": "HCP100830",
+      "control_hcp_id": "HCP102005",
+      "propensity_treated": 0.7131108641624451,
+      "propensity_control": 0.8109275698661804,
+      "score_distance": 0.09781670570373535,
+      "treated_outcome": -1.071895424836601,
+      "control_outcome": 2.000000000000001,
+      "ite_nrx": -3.071895424836602
+    },
+    {
+      "treated_hcp_id": "HCP101240",
+      "control_hcp_id": "HCP102177",
+      "propensity_treated": 0.7510524988174438,
+      "propensity_control": 0.8507879972457886,
+      "score_distance": 0.09973549842834473,
+      "treated_outcome": 0.625,
+      "control_outcome": -1.3529411764705879,
+      "ite_nrx": 1.9779411764705879
+    },
+    {
+      "treated_hcp_id": "HCP102444",
+      "control_hcp_id": "HCP102149",
+      "propensity_treated": 0.7886666655540466,
+      "propensity_control": 0.8875114321708679,
+      "score_distance": 0.09884476661682129,
+      "treated_outcome": -0.09057971014492727,
+      "control_outcome": 0.3888888888888893,
+      "ite_nrx": -0.47946859903381656
+    }
+  ],
+  "output_files": [
+    "data_profile.csv",
+    "propensity_scores.csv",
+    "propensity_model_report.json",
+    "matched_cohort.csv",
+    "weighted_cohort.csv",
+    "covariate_balance.csv",
+    "balance_report.json",
+    "causal_effect_estimates.csv",
+    "cate_estimates.csv",
+    "heterogeneous_effects.csv",
+    "treatment_effect_validation.csv",
+    "treatment_effect_summary.csv",
+    "causal_effect_report.json"
+  ]
+}

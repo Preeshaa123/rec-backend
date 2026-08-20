@@ -1,0 +1,15 @@
+dataset,rows,columns,missing_columns
+_checksums,13,"filename,row_count,sha256,generated_at",
+business_assumptions,12,"product,scenario,expected_fills_per_new_rx,net_contribution_per_fill,net_contribution_per_incremental_nrx",
+data_dictionary,75,"dataset,column,data_type,description,example_value,constraints",
+data_quality_report,120,"check_name,dataset,expected,observed,status",
+event_attendance,9926,"event_id,hcp_id,registered,verified_attended,duration,engagement",
+event_cost,300,"event_id,honorarium,venue,meal,travel,agency,total",
+event_invitations,28331,"event_id,hcp_id,invited_at,channel,eligible_reason",
+events,300,"event_id,date,topic,format,speaker,status",
+ground_truth,5033,"event_id,hcp_id,true_event_effect_nrx,true_event_effect_trx",
+hcp_master,2500,"hcp_id,specialty,region,segment,active_flag",
+hcp_rx_monthly,207596,"hcp_id,month,product,nrx,trx,competitor_trx",
+identity_crosswalk,2500,"master_hcp_id,crm_hcp_id,event_hcp_id,rx_vendor_hcp_id,match_status","event_hcp_id,rx_vendor_hcp_id"
+market_factors,224,"region,month,access,seasonality,competitor_index",
+marketing_activity,80000,"hcp_id,date,rep_calls,emails,samples,other_events",

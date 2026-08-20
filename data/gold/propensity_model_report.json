@@ -1,0 +1,36 @@
+{
+  "model": "xgboost_binary_classifier",
+  "roc_auc": 0.9213744259392465,
+  "brier_score": 0.09562696516513824,
+  "propensity_summary": {
+    "treated_mean": 0.9287423491477966,
+    "treated_min": 0.27272266149520874,
+    "treated_max": 0.9999241828918457,
+    "control_mean": 0.15339399874210358,
+    "control_min": 0.00015242959489114583,
+    "control_max": 0.8875114321708679
+  },
+  "feature_importance": {
+    "active_flag": 0.14443454146385193,
+    "avg_rep_calls": 0.0921291932463646,
+    "specialty_Oncology": 0.08113434910774231,
+    "total_emails": 0.06933420151472092,
+    "avg_trx_pre": 0.06163685768842697,
+    "specialty_Dermatology": 0.04659060016274452,
+    "specialty_Psychiatry": 0.041280750185251236,
+    "avg_emails": 0.03308112919330597,
+    "specialty_Gastroenterology": 0.032607510685920715,
+    "specialty_Neurology": 0.03068672865629196,
+    "specialty_Endocrinology": 0.02986999787390232,
+    "avg_competitor_trx_pre": 0.02842910960316658,
+    "avg_samples": 0.02622207999229431,
+    "avg_nrx_pre": 0.022460130974650383,
+    "specialty_Cardiology": 0.02140326425433159,
+    "avg_other_events": 0.018829897046089172,
+    "specialty_Primary Care": 0.018100904300808907,
+    "segment_Medium": 0.017564984038472176,
+    "region_West": 0.016373394057154655,
+    "total_other_events": 0.015714384615421295
+  },
+  "project_root": "D:\\rec-backend"
+}
